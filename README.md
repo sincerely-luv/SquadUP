@@ -6,7 +6,7 @@ SquadUP — платформа для поиска тиммейтов, форм�
 
 ## Ссылки
 
-* **Опубликованный проект:** [Открыть сайт](#)
+* **Опубликованный проект:** [Открыть сайт](https://sincerely-luv.github.io/SquadUP/index.html)
 * **Дизайн-система:** [Посмотреть макет в Figma](https://www.figma.com/design/LWUedZ7c9PCFl24KhsnRVH/Untitled?node-id=0-1&t=2aufIDLdnfsv22Ui-1)
 
 ## Страницы проекта
