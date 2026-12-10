@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SquadUP — платформа для поиска игроков, формирования команд и участия в турнирах.">
+  <title>SquadUP — найди тиммейта и побеждай</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anta&family=Jura:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="pages/styles.css">
+  <script src="pages/script.js" defer></script>
+</head>
+<body id="top">
+
+  <!-- ================= Первый экран ================= -->
+  <header class="page-top">
+    <nav class="site-header" aria-label="Основная навигация">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="index.html" aria-label="SquadUP — на главную">SUP</a>
+
+        <ul class="site-nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="anketa.html">Анкеты</a></li>
+          <li><a class="tournaments-disabled">Турниры</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+
+        <a class="header-cta" href="create-anketa.html">Ваша анкета</a>
+      </div>
+    </nav>
+
+    <div class="container hero">
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__brand">SquadUP</span>
+          <span class="hero__tagline">Найди лучшего<br>тиммейта и побеждай</span>
+        </h1>
+
+        <span class="hero__rule" aria-hidden="true"></span>
+
+        <p class="hero__lead">
+          Платформа для поиска игроков, формирования команд<br>
+          и участия в соревнованиях.
+        </p>
+
+        <nav class="hero__actions" aria-label="Основные действия">
+          <a class="hero__button hero__button--left" href="pages/anketa.html">Найти пати</a>
+          <a class="hero__button hero__button--right" href="pages/tournaments.html">Турниры</a>
+          <a class="hero__button hero__button--wide" href="#reviews">Наши отзывы</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= Дисциплины ================= -->
+    <section class="disciplines" id="disciplines" aria-labelledby="disciplines-title">
+      <div class="container">
+        <h2 class="section-title" id="disciplines-title">Поддерживаемые<br>дисциплины</h2>
+
+        <div class="disciplines__grid">
+          <article class="game-card">
+            <img class="game-card__art" src="assets/discipline-valorant.png" width="290" height="290" alt="Логотип Valorant">
+            <h3 class="game-card__name">VALORANT</h3>
+            <a class="button button--outline game-card__button" href="pages/anketa.html">Найти пати</a>
+          </article>
+
+          <article class="game-card">
+            <img class="game-card__art" src="assets/discipline-cs2.png" width="290" height="290" alt="Логотип CS 2">
+            <h3 class="game-card__name">CS 2</h3>
+            <a class="button button--outline game-card__button" href="pages/anketa.html">Найти пати</a>
+          </article>
+
+          <article class="game-card">
+            <img class="game-card__art" src="assets/discipline-dota.png" width="290" height="290" alt="Логотип Dota 2">
+            <h3 class="game-card__name">DOTA 2</h3>
+            <a class="button button--outline game-card__button" href="pages/anketa.html">Найти пати</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Процесс ================= -->
+    <section class="process" aria-labelledby="process-title">
+      <div class="container">
+        <h2 class="section-title" id="process-title">Как выглядит процесс?</h2>
+        <p class="process__subtitle">Три шага от поиска тиммейта до участия в турнире</p>
+
+        <ol class="process__numbers" aria-hidden="true">
+          <li class="process__number">1</li>
+          <li class="process__line"></li>
+          <li class="process__number">2</li>
+          <li class="process__line"></li>
+          <li class="process__number">3</li>
+        </ol>
+
+        <div class="process__cards">
+          <article class="process-card">
+            <img class="process-card__image" src="assets/process-1.png" width="1024" height="765" alt="Иллюстрация: создание анкеты игрока">
+            <h3 class="process-card__text">Создай анкету/Выбери игрока<br>по твоему уровню игры</h3>
+          </article>
+
+          <article class="process-card">
+            <img class="process-card__image" src="assets/process-2.png" width="1024" height="765" alt="Иллюстрация: просмотр анкет игроков">
+            <h3 class="process-card__text">Подожди, когда откликнутся на твою анкету,<br>и параллельно просматривай анкеты игроков</h3>
+          </article>
+
+          <article class="process-card">
+            <img class="process-card__image" src="assets/process-3.png" width="1024" height="765" alt="Иллюстрация: регистрация команды на турнир">
+            <h3 class="process-card__text">Зарегистрируй свою команду<br>на турнир</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Турниры ================= -->
+    <section class="tournaments" id="tournaments" aria-labelledby="tournaments-title">
+      <div class="container">
+        <h2 class="section-title" id="tournaments-title">Ближайшие турниры</h2>
+
+        <div class="tournaments__grid">
+          <article class="tournament-card tournament-card--1">
+            <h3 class="tournament-card__name">RETAKE MASTERS</h3>
+            <p class="tournament-card__details">
+              Игра: Valorant<br>
+              Призовой: 5000 руб.<br>
+              Дата: 18 Октября
+            </p>
+            <a class="button button--pink tournament-card__button" href="pages/participate.html">Участвовать</a>
+          </article>
+
+          <article class="tournament-card tournament-card--2">
+            <h3 class="tournament-card__name">DUO SHOWDOWN</h3>
+            <p class="tournament-card__details">
+              Игра: CS:GO 2<br>
+              Призовой: 3000 руб.<br>
+              Дата: 20 Октября
+            </p>
+            <a class="button button--pink tournament-card__button" href="pages/participate.html">Участвовать</a>
+          </article>
+
+          <article class="tournament-card tournament-card--3">
+            <h3 class="tournament-card__name">CHAMPIONSHIP</h3>
+            <p class="tournament-card__details">
+              Игра: DOTA 2<br>
+              Призовой: 10000 руб.<br>
+              Дата: 25 Октября
+            </p>
+            <a class="button button--pink tournament-card__button" href="pages/participate.html">Участвовать</a>
+          </article>
+        </div>
+
+        <a class="button button--surface tournaments__more" href="pages/tournaments.html">Посмотреть больше турниров</a>
+      </div>
+    </section>
+
+    <!-- ================= Лучшие команды ================= -->
+    <section class="teams" id="teams" aria-labelledby="teams-title">
+      <div class="container">
+        <h2 class="section-title" id="teams-title">Лучшие команды турниров</h2>
+
+        <div class="teams__list-wrap">
+
+          <header class="teams__header">
+            <span class="teams__header-main">
+              <span class="teams__header-place"></span>
+              <span class="teams__header-game">Игра</span>
+              <span class="teams__header-name">Название</span>
+            </span>
+
+            <span class="teams__header-stats">
+              <span>Победы</span>
+              <span>Призовые</span>
+              <span>Очки</span>
+            </span>
+          </header>
+
+          <ol class="teams__list">
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">1</span>
+                <span class="teams__game"><img src="assets/logo-valorant.png" alt="Valorant" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">15</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">22500</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">1450</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">2</span>
+                <span class="teams__game"><img src="assets/logo-cs2.png" alt="CS 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">9</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">15000</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">1200</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">3</span>
+                <span class="teams__game"><img src="assets/logo-cs2.png" alt="CS 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">12</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">13000</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">930</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">4</span>
+                <span class="teams__game"><img src="assets/logo-valorant.png" alt="Valorant" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">4</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">12500</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">1100</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">5</span>
+                <span class="teams__game"><img src="assets/logo-dota.png" alt="Dota 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">3</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">11000</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">890</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">6</span>
+                <span class="teams__game"><img src="assets/logo-valorant.png" alt="Valorant" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">2</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">3500</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">460</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">7</span>
+                <span class="teams__game"><img src="assets/logo-valorant.png" alt="Valorant" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">2</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">300</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">200</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">8</span>
+                <span class="teams__game"><img src="assets/logo-dota.png" alt="Dota 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">1</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">1000</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">50</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">9</span>
+                <span class="teams__game"><img src="assets/logo-cs2.png" alt="CS 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">1</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">1000</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">50</span></span>
+              </span>
+            </li>
+
+            <li class="teams__row">
+              <span class="teams__main">
+                <span class="teams__place">10</span>
+                <span class="teams__game"><img src="assets/logo-cs2.png" alt="CS 2" width="52" height="46"></span>
+                <span class="teams__name">test</span>
+              </span>
+              <span class="teams__stats">
+                <span class="teams__stat"><span class="teams__stat-label">Победы</span><span class="teams__stat-value">1</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Призовые</span><span class="teams__stat-value">500</span></span>
+                <span class="teams__stat"><span class="teams__stat-label">Очки</span><span class="teams__stat-value">50</span></span>
+              </span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Отзывы ================= -->
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 class="section-title" id="reviews-title">Отзывы</h2>
+
+        <div class="reviews__row" data-reviews>
+          <button class="reviews__arrow" type="button" data-reviews-prev aria-controls="reviews-page-1 reviews-page-2" aria-label="Предыдущая страница отзывов">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+              <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="reviews__shell">
+            <p class="reviews__rating">
+              <span class="reviews__rating-value">4.9</span>
+              <span class="reviews__rating-star" aria-hidden="true">★</span>
+              <span class="reviews__rating-separator" aria-hidden="true">|</span>
+              <span>10 отзывов</span>
+            </p>
+
+            <div class="reviews__viewport">
+              <div class="reviews__page" id="reviews-page-1" data-reviews-page role="group" aria-roledescription="страница отзывов" aria-label="Страница 1 из 2">
+                <div class="reviews__cards">
+                  <article class="review-card">
+                    <header class="review-card__head">
+                      <img class="review-card__avatar" src="assets/review-lotus.png" width="108" height="108" alt="Аватар Антона">
+                      <div class="review-card__person">
+                        <h3 class="review-card__name">Антон</h3>
+                        <p class="review-card__date">5 октября</p>
+                      </div>
+                    </header>
+
+                    <p class="review-card__stars" role="img" aria-label="Оценка 4 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span class="is-empty" aria-hidden="true">★</span>
+                    </p>
+
+                    <p class="review-card__text">Супер! Все честно</p>
+                  </article>
+
+                  <article class="review-card">
+                    <header class="review-card__head">
+                      <img class="review-card__avatar" src="assets/review-woman.png" width="108" height="108" alt="Аватар Mrsaund">
+                      <div class="review-card__person">
+                        <h3 class="review-card__name">Mrsaund</h3>
+                        <p class="review-card__date">17 октября</p>
+                      </div>
+                    </header>
+
+                    <p class="review-card__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </p>
+
+                    <p class="review-card__text">Замечательный сервер, призовые за турнир прислали в течение 30 минут!</p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="reviews__page" id="reviews-page-2" data-reviews-page role="group" aria-roledescription="страница отзывов" aria-label="Страница 2 из 2" hidden>
+                <div class="reviews__cards">
+                  <article class="review-card">
+                    <header class="review-card__head">
+                      <img class="review-card__avatar" src="assets/review-gts.png" width="108" height="108" alt="Аватар Gts">
+                      <div class="review-card__person">
+                        <h3 class="review-card__name">Gts</h3>
+                        <p class="review-card__date">1 октября</p>
+                      </div>
+                    </header>
+
+                    <p class="review-card__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </p>
+
+                    <p class="review-card__text">Мне все понравилось, спасибо</p>
+                  </article>
+
+                  <article class="review-card">
+                    <header class="review-card__head">
+                      <img class="review-card__avatar" src="assets/review-franse.png" width="108" height="108" alt="Аватар Franse">
+                      <div class="review-card__person">
+                        <h3 class="review-card__name">Franse</h3>
+                        <p class="review-card__date">29 сентября</p>
+                      </div>
+                    </header>
+
+                    <p class="review-card__stars" role="img" aria-label="Оценка 5 из 5">
+                      <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                    </p>
+
+                    <p class="review-card__text">Я оооочень доволен и приду еще</p>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <p class="visually-hidden" data-reviews-status aria-live="polite">Страница 1 из 2</p>
+          </div>
+
+          <button class="reviews__arrow" type="button" data-reviews-next aria-controls="reviews-page-1 reviews-page-2" aria-label="Следующая страница отзывов">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+              <path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 class="section-title" id="faq-title">Часто задаваемые вопросы</h2>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary class="faq__summary">
+              <span class="faq__question">Как найти тиммейта для своей игры?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">Создай анкету, укажи любимую игру, свой ранг и предпочтения. Затем просматривай анкеты игроков и выбирай тех, кто подходит тебе по стилю игры.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__summary">
+              <span class="faq__question">Можно ли найти команду под свой ранг?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">Да! Укажи свой ранг в профиле и используй фильтры, чтобы найти игроков с похожим уровнем игры.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__summary">
+              <span class="faq__question">Как подобрать игроков с похожим уровнем игры?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">При поиске учитывай ранг, опыт, игровую роль и предпочитаемый стиль игры. Так будет проще найти подходящую команду.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__summary">
+              <span class="faq__question">Что делать, если я новичок и у меня мало опыта?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">Не переживай! Укажи свой уровень в анкете и ищи игроков, которые тоже хотят учиться, тренироваться и развиваться вместе.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__summary">
+              <span class="faq__question">Как зарегистрироваться на турнир?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq__answer">Выбери подходящий турнир, изучи его правила и нажми кнопку регистрации. Далее следуй инструкциям на странице турнира.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Подвал ================= -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="footer__brand">
+        <a class="footer__logo" href="index.html">SquadUP</a>
+        <p class="footer__tagline">Лучшие игроки с нами</p>
+      </div>
+
+      <section class="footer__contacts" aria-labelledby="footer-contacts-title">
+        <h2 class="footer__title" id="footer-contacts-title">Контакты</h2>
+        <a href="tel:+79645454332">8 964 545 43 32</a>
+        <a href="mailto:Squad@yandex.ru">Squad@yandex.ru</a>
+      </section>
+
+      <section class="footer__social" aria-labelledby="footer-social-title">
+        <h2 class="footer__title" id="footer-social-title">Мы в соц. сетях</h2>
+        <nav class="footer__icons" aria-label="Социальные сети">
+          <a href="pages/social.html" aria-label="Instagram">
+            <img src="assets/social-instagram.png" width="48" height="48" alt="иконка инстаграмм">
+          </a>
+          <a href="pages/social.html" aria-label="Telegram">
+            <img src="assets/social-telegram.png" width="48" height="48" alt="иконка телеграмм">
+          </a>
+          <a href="https://vk.ru/loyoself" aria-label="VK">
+            <img src="assets/social-vk.png" width="48" height="48" alt="иконка вк">
+          </a>
+        </nav>
+      </section>
+    </div>
+  </footer>
+
+</body>
+</html>

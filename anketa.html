@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Анкета игрока Ворон на платформе SquadUP: рейтинг, описание, игровая информация и любимые персонажи.">
+  <title>SquadUP — анкета игрока Ворон</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anta&family=Jura:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="pages/anketa.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="site-header__inner" aria-label="Основная навигация">
+      <a class="site-header__logo" href="index.html" aria-label="SquadUP — на главную">SUP</a>
+
+      <ul class="site-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="anketa.html" aria-current="page">Анкеты</a></li>
+        <li><a class="tournaments-disabled">Турниры</a></li>
+        <li><a href="index.html#faq">Вопросы</a></li>
+        <li><a href="index.html#reviews">Отзывы</a></li>
+      </ul>
+
+      <a class="header-cta" href="create-anketa.html">Ваша анкета</a>
+    </nav>
+  </header>
+
+  <main class="profile">
+    <section class="profile__inner" aria-labelledby="profile-title">
+      <h1 class="profile__title" id="profile-title">Анкета игрока</h1>
+
+      <article class="profile-card" aria-labelledby="player-name">
+        <div class="profile-card__top">
+          <div class="profile-card__details">
+            <header class="profile-card__head">
+              <h2 class="profile-card__name" id="player-name">Ворон</h2>
+              <p class="profile-card__rating">Рейтинг игрока: 5.0</p>
+            </header>
+
+            <p class="profile-card__age">17 лет</p>
+
+            <section class="profile-card__block">
+              <h3 class="profile-card__subtitle">Описание</h3>
+              <p class="profile-card__text">Ищу стак для туриков. постоянно учусь, смотрю демки, апаюсь в скилухе. 5к+ часов. Есть опыт туриков и праков</p>
+            </section>
+
+            <section class="profile-card__block profile-card__block--link">
+              <h3 class="profile-card__subtitle">Внутриигровая информация</h3>
+              <a class="profile-card__field profile-card__link"
+                 href="https://tracker.gg/valorant/profile/riot/%E6%A1%9C%E5%A4%9C%E8%8A%B1%23sss/overview"
+                 target="_blank"
+                 rel="noopener noreferrer">桜夜花#sss
+              </a>
+            </section>
+
+            <section class="profile-card__chars" aria-labelledby="characters-title">
+              <h3 class="profile-card__subtitle" id="characters-title">Часто играемые персонажи</h3>
+
+              <ul class="character-list">
+                <li class="character-list__item">
+                  <img src="assets/profile/char-sage.png" width="148" height="127" alt="Сейдж">
+                </li>
+                <li class="character-list__item">
+                  <img src="assets/profile/char-sova.png" width="148" height="127" alt="Сова">
+                </li>
+                <li class="character-list__item">
+                  <img src="assets/profile/char-skye.png" width="148" height="127" alt="Скай">
+                </li>
+                <li class="character-list__item">
+                  <img src="assets/profile/char-omen.png" width="148" height="127" alt="Омен">
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <aside class="profile-card__game" aria-labelledby="game-info-title">
+            <h2 class="visually-hidden" id="game-info-title">Игровая информация</h2>
+
+            <ul class="game-info">
+              <li>Игра: VALORANT</li>
+              <li>Звание: Новичок</li>
+              <li>Цель: Pro игра</li>
+              <li>Часовой пояс: UTC +3</li>
+              <li>Что ищем: Команда</li>
+            </ul>
+          </aside>
+        </div>
+
+        <button class="profile-card__cta" type="button" data-contact-open>Откликнуться</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer__brand">
+        <a class="footer__logo" href="index.html">SquadUP</a>
+        <p class="footer__tagline">Лучшие игроки с нами</p>
+      </div>
+
+      <section class="footer__contacts" aria-labelledby="footer-contacts-title">
+        <h2 class="footer__title" id="footer-contacts-title">Контакты</h2>
+        <a href="tel:+79645454332">8 964 545 43 32</a>
+        <a href="mailto:Squad@yandex.ru">Squad@yandex.ru</a>
+      </section>
+
+      <section class="footer__social" aria-labelledby="footer-social-title">
+        <h2 class="footer__title" id="footer-social-title">Мы в соц. сетях</h2>
+        <nav class="footer__icons" aria-label="Социальные сети">
+          <a href="pages/social.html" aria-label="Instagram">
+            <img src="assets/social-instagram.png" width="48" height="48" alt="иконка инстаграмм">
+          </a>
+          <a href="pages/social.html" aria-label="Telegram">
+            <img src="assets/social-telegram.png" width="48" height="48" alt="иконка телеграмм">
+          </a>
+          <a href="https://vk.ru/loyoself" aria-label="VK">
+            <img src="assets/profile/social-vk.png" width="48" height="48" alt="иконка вк">
+          </a>
+        </nav>
+      </section>
+    </div>
+  </footer>
+
+  <dialog class="contact-modal" data-contact-modal hidden>
+
+      <!-- Окно заполнения контактов -->
+      <div class="contact-modal__dialog contact-modal__dialog--form"
+           data-contact-panel="form"
+           role="dialog"
+           aria-modal="true"
+           aria-labelledby="contact-modal-title">
+
+          <button class="contact-modal__close"
+                  type="button"
+                  data-contact-close
+                  aria-label="Закрыть окно">
+              ×
+          </button>
+
+          <form class="contact-modal__form" data-contact-form novalidate>
+
+              <h2 class="contact-modal__title" id="contact-modal-title">
+                  Оставьте контакты для связи
+              </h2>
+
+              <label class="visually-hidden" for="contact-modal-input">
+                  Контакты для связи
+              </label>
+
+              <input class="contact-modal__field"
+                    id="contact-modal-input"
+                    name="contact"
+                    type="text"
+                    placeholder="заполните поле"
+                    autocomplete="off"
+                    data-contact-input>
+
+              <button class="contact-modal__button" type="submit">
+                  Отправить
+              </button>
+
+          </form>
+      </div>
+
+      <!-- Окно ошибки -->
+      <div class="contact-modal__dialog contact-modal__dialog--error"
+           data-contact-panel="error"
+           role="alertdialog"
+           aria-modal="true"
+           aria-labelledby="contact-modal-error"
+           tabindex="-1"
+           hidden>
+
+          <button class="contact-modal__close"
+                  type="button"
+                  data-contact-close
+                  aria-label="Закрыть окно">
+              ×
+          </button>
+
+          <p class="contact-modal__error-text" id="contact-modal-error">
+              Данные не заполнены
+          </p>
+
+      </div>
+
+      <!-- Окно успешной отправки -->
+      <div class="contact-modal__dialog contact-modal__dialog--success"
+           data-contact-panel="success"
+           role="alertdialog"
+           aria-modal="true"
+           aria-labelledby="contact-modal-success"
+           tabindex="-1"
+           hidden>
+
+          <button class="contact-modal__close"
+                  type="button"
+                  data-contact-close
+                  aria-label="Закрыть окно">
+              ×
+          </button>
+
+          <span class="contact-modal__check" aria-hidden="true">
+              <img src="assets/profile/check.svg"
+                  width="130"
+                  height="130"
+                  alt="">
+          </span>
+
+          <p class="contact-modal__success-text" id="contact-modal-success">
+              Данные успешно отправлены
+          </p>
+
+      </div>
+
+  </dialog>
+
+  <script src="pages/anketa.js"></script>
+</body>
+</html>

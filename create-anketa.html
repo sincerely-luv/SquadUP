@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Создание анкеты игрока на платформе SquadUP: укажите игровые данные, выберите персонажей и опубликуйте анкету.">
+  <meta name="theme-color" content="#26204e">
+  <title>SquadUP — создание анкеты</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anta&family=Jura:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="pages/create-anketa.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container" aria-label="Основная навигация">
+      <ul class="row align-items-center g-0">
+        <li class="col-12 col-lg-auto">
+          <a class="site-header__logo" href="index.html" aria-label="SquadUP — на главную">SUP</a>
+        </li>
+
+        <li class="col-12 col-lg order-2 order-lg-2">
+          <ul class="site-nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="anketa.html">Анкеты</a></li>
+            <li><a class="tournaments-disabled">Турниры</a></li>
+            <li><a href="index.html#faq">Вопросы</a></li>
+            <li><a href="index.html#reviews">Отзывы</a></li>
+          </ul>
+        </li>
+
+        <li class="col-12 col-lg-auto order-3 order-lg-3 text-end">
+          <a class="header-cta" href="create-anketa.html" aria-current="page">Ваша анкета</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="create-main">
+    <p class="create-bg" aria-hidden="true">
+      <img src="assets/create/bg.png" alt="" width="2304" height="1296">
+    </p>
+
+    <div class="create-section">
+      <div class="container">
+        <h1 class="create-title" id="create-title">Опубликовать анкету</h1>
+
+        <form class="create-form" action="index.html" method="get">
+          <ul class="row g-0 gy-3">
+            <li class="col-12">
+              <label class="create-label" for="nickname">Никнейм</label>
+              <input class="form-control create-control" id="nickname" name="nickname" type="text" placeholder="заполните поле" autocomplete="nickname" required>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="age">Возраст</label>
+              <input class="form-control create-control" id="age" name="age" type="text" inputmode="numeric" pattern="[0-9]*" placeholder="заполните поле" autocomplete="off" required>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="game">Игра</label>
+              <select class="form-select create-control" id="game" name="game" required>
+                <option value="" disabled selected>выберите поле</option>
+                <option value="valorant">VALORANT</option>
+                <option value="csgo2">CS:GO 2</option>
+                <option value="dota2">Dota 2</option>
+              </select>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="rank">Звание</label>
+              <span class="rank-field">
+                <select class="form-select create-control" id="rank" name="rank" required aria-haspopup="dialog" aria-controls="rank-dialog">
+                  <option value="" disabled selected>выберите поле</option>
+                  <option value="novice">Новичок</option>
+                  <option value="bronze">Бронза</option>
+                  <option value="silver">Серебро</option>
+                  <option value="gold">Золото</option>
+                  <option value="platinum">Платина</option>
+                </select>
+                <button class="rank-field__overlay" type="button" aria-hidden="true" tabindex="-1"></button>
+              </span>
+            </li>
+
+            <li class="col-12">
+
+              <label class="create-label" for="timezone">Часовой пояс</label>
+              <select class="form-select create-control" id="timezone" name="timezone" required>
+                <option value="" disabled selected>выберите поле</option>
+                <option value="utc+2">UTC +2</option>
+                <option value="utc+3">UTC +3</option>
+                <option value="utc+4">UTC +4</option>
+                <option value="utc+5">UTC +5</option>
+                <option value="utc+6">UTC +6</option>
+                <option value="utc+7">UTC +7</option>
+                <option value="utc+8">UTC +8</option>
+                <option value="utc+9">UTC +9</option>
+                <option value="utc+10">UTC +10</option>
+                <option value="utc+11">UTC +11</option>
+                <option value="utc+12">UTC +12</option>
+              </select>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="description">Описание</label>
+              <textarea class="form-control create-control create-control--area" id="description" name="description" placeholder="заполните поле" required></textarea>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="goal">Цель</label>
+              <select class="form-select create-control" id="goal" name="goal" required>
+                <option value="" disabled selected>выберите поле</option>
+                <option value="pro">Pro игра</option>
+                <option value="fun">Fun игра</option>
+              </select>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="looking-for">Что ищем</label>
+              <select class="form-select create-control" id="looking-for" name="looking_for" required>
+                <option value="" disabled selected>выберите поле</option>
+                <option value="player">Игрока</option>
+                <option value="team">Команду</option>
+              </select>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="stats-link">Ссылка на внутриигровую статистику</label>
+              <input class="form-control create-control" id="stats-link" name="stats_link" type="url" placeholder="заполните поле" autocomplete="url">
+            </li>
+
+            <li class="col-12 create-field--characters">
+              <p class="create-label create-label--characters" id="characters-label">Добавьте ваших персонажей</p>
+
+              <details class="char-picker" aria-labelledby="characters-label">
+                <summary class="char-picker__toggle">
+                  <span class="visually-hidden">Показать персонажей</span>
+                </summary>
+
+                <fieldset class="char-picker__panel">
+                  <legend class="visually-hidden">Выберите ваших персонажей</legend>
+
+                  <ul class="row row-cols-2 row-cols-sm-3 row-cols-lg-6 char-picker__grid">
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Jett">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/jett.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Jett</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Reyna">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/reyna.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Reyna</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Sage">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/sage.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Sage</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Phoenix">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/phoenix.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Phoenix</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Omen">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/omen.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Omen</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Killjoy">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/killjoy.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Killjoy</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Invoker">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/invoker.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Invoker</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Pudge">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/pudge.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Pudge</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Juggernaut">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/juggernaut.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Juggernaut</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Crystal Maiden">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/crystal-maiden.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Crystal Maiden</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Phantom Assassin">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/phantom-assassin.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Phantom Assassin</span>
+                      </label>
+                    </li>
+
+                    <li class="col">
+                      <label class="char-card">
+                        <input class="visually-hidden char-card__input" type="checkbox" name="characters" value="Axe">
+                        <span class="char-card__portrait">
+                          <img src="assets/create/characters/axe.png" alt="" width="151" height="151" loading="lazy" decoding="async">
+                        </span>
+                        <span class="char-card__name">Axe</span>
+                      </label>
+                    </li>
+                  </ul>
+                </fieldset>
+              </details>
+            </li>
+
+            <li class="col-12">
+              <label class="create-label" for="contacts">Контакты</label>
+              <input class="form-control create-control" id="contacts" name="contacts" type="text" placeholder="заполните поле" autocomplete="off" required>
+            </li>
+          </ul>
+
+          <p class="create-actions">
+            <button class="btn create-submit" type="submit">Опубликовать</button>
+          </p>
+        </form>
+
+        <dialog class="rank-modal" id="rank-dialog" aria-labelledby="rank-dialog-title">
+          <h2 class="visually-hidden" id="rank-dialog-title">Выберите звание</h2>
+
+          <ul class="rank-modal__list">
+            <li>
+              <button class="rank-modal__option" type="button" data-rank="novice">
+                <span class="rank-modal__icon rank-modal__icon--novice">
+                  <img src="assets/create/ranks/novice-inner.png" alt="" width="54" height="54">
+                </span>
+                <span class="rank-modal__name">Новичок</span>
+              </button>
+            </li>
+
+            <li>
+              <button class="rank-modal__option" type="button" data-rank="bronze">
+                <span class="rank-modal__icon">
+                  <img src="assets/create/ranks/bronze.png" alt="" width="64" height="64">
+                </span>
+                <span class="rank-modal__name">Бронза</span>
+              </button>
+            </li>
+
+            <li>
+              <button class="rank-modal__option" type="button" data-rank="silver">
+                <span class="rank-modal__icon">
+                  <img src="assets/create/ranks/silver.png" alt="" width="64" height="64">
+                </span>
+                <span class="rank-modal__name">Серебро</span>
+              </button>
+            </li>
+
+            <li>
+              <button class="rank-modal__option" type="button" data-rank="gold">
+                <span class="rank-modal__icon">
+                  <img src="assets/create/ranks/gold.png" alt="" width="64" height="64">
+                </span>
+                <span class="rank-modal__name">Золото</span>
+              </button>
+            </li>
+
+            <li>
+              <button class="rank-modal__option" type="button" data-rank="platinum">
+                <span class="rank-modal__icon">
+                  <img src="assets/create/ranks/platinum.png" alt="" width="64" height="64">
+                </span>
+                <span class="rank-modal__name">Платина</span>
+              </button>
+            </li>
+          </ul>
+        </dialog>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+        <div class="col-12 col-lg-4">
+          <div class="footer__brand text-center text-lg-start">
+            <a class="footer__logo" href="index.html">SquadUP</a>
+            <p class="footer__tagline">Лучшие игроки с нами</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <section class="footer__contacts pt-lg-3">
+            <h2 class="footer__title">Контакты</h2>
+            <a href="tel:+79645454332">8 964 545 43 32</a>
+            <a href="mailto:Squad@yandex.ru">Squad@yandex.ru</a>
+          </section>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <section class="footer__social pt-lg-3 text-center text-lg-end">
+            <h2 class="footer__title">Мы в соц. сетях</h2>
+            <nav class="footer__icons justify-content-center justify-content-lg-end" aria-label="Социальные сети">
+              <a href="pages/social.html" aria-label="Instagram">
+                <img src="assets/social-instagram.png" width="48" height="48" alt="">
+              </a>
+              <a href="pages/social.html" aria-label="Telegram">
+                <img src="assets/social-telegram.png" width="48" height="48" alt="">
+              </a>
+              <a href="https://vk.ru/loyoself" aria-label="VK">
+                <img src="assets/profile/social-vk.png" width="48" height="48" alt="">
+              </a>
+            </nav>
+          </section>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="success-modal" id="success-modal" aria-labelledby="success-title">
+    <button class="modal-close"
+            type="button"
+            data-success-close
+            aria-label="Закрыть окно">
+        ×
+    </button>
+    <div class="success-modal__inner">
+      <p class="success-modal__badge" aria-hidden="true">
+        <svg viewBox="0 0 130 130" width="130" height="130" focusable="false">
+          <path d="M38 66 L57 86 L91 49" fill="none" stroke="#000000" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </p>
+      <p class="success-modal__title" id="success-title">Анкета отправлена</p>
+    </div>
+  </dialog>
+
+  <script src="pages/create-anketa.js" defer></script>
+</body>
+</html>
