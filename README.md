@@ -6,7 +6,7 @@
 
 ## Ссылки
 
-* **Опубликованный проект:** [Открыть сайт](https://username.github.io/squadup/)
+* **Опубликованный проект:** [Открыть сайт](https://sincerely-luv.github.io/SquadUP/)
 * **Дизайн-система:** [Посмотреть макет в Figma](https://www.figma.com/)
 
 ## Страницы проекта
